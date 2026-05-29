@@ -1,4 +1,5 @@
-<img width="1892" height="913" alt="image" src="https://github.com/user-attachments/assets/79c83f67-7e88-4039-bbc3-01b30a8c38a4" />
+<img width="695" height="887" alt="image" src="https://github.com/user-attachments/assets/3e12a96b-47fb-4f47-8f44-8dfafe417160" />
+
 Consultor de CEP
 Formulário de cadastro com preenchimento automático de endereço via CEP. Ao digitar o CEP, os campos de logradouro, bairro, cidade e estado são preenchidos automaticamente consumindo a API pública ViaCEP.
 🔗 Demo
